@@ -638,3 +638,210 @@ footer a {
         text-align: center;
     }
 }
+
+/* Access Counter Widget */
+.access-counter-section {
+    max-width: 800px;
+    margin: 1.5rem auto 0;
+    padding: 0 1rem;
+}
+
+.counter-card {
+    background: var(--bg-white);
+    border: 2px solid #B3E5FC;
+    border-radius: var(--border-radius);
+    padding: 1rem 1.2rem;
+    box-shadow: var(--shadow);
+}
+
+.counter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.8rem;
+}
+
+.counter-title {
+    font-size: 0.98rem;
+    font-weight: 900;
+    color: var(--primary-dark);
+}
+
+.counter-sub {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    background: var(--primary-light);
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+}
+
+.counter-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.6rem;
+    margin-bottom: 0.75rem;
+}
+
+.counter-stat-item {
+    background: #F5FBFF;
+    border: 1.5px solid #B3E5FC;
+    border-radius: 14px;
+    padding: 0.6rem 0.5rem;
+    text-align: center;
+}
+
+.counter-stat-item.total {
+    background: linear-gradient(135deg, #E1F5FE, #FFFFFF);
+    border-color: var(--primary-main);
+}
+
+.counter-label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    margin-bottom: 0.2rem;
+}
+
+.counter-value {
+    display: block;
+    font-size: 1.35rem;
+    font-weight: 900;
+    color: var(--primary-dark);
+    font-variant-numeric: tabular-nums;
+}
+
+.counter-stat-item.today .counter-value {
+    color: var(--accent-pink);
+}
+
+.counter-history-details {
+    border-top: 2px dashed #E1F5FE;
+    padding-top: 0.6rem;
+}
+
+.counter-history-toggle {
+    font-size: 0.82rem;
+    font-weight: 800;
+    color: var(--primary-dark);
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    padding: 0.25rem;
+    border-radius: 10px;
+    transition: background 0.2s;
+}
+
+.counter-history-toggle:hover {
+    background: var(--primary-light);
+}
+
+.counter-history-toggle::-webkit-details-marker {
+    display: none;
+}
+
+.counter-history-body {
+    margin-top: 0.8rem;
+}
+
+.counter-loading {
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    padding: 0.5rem 0;
+}
+
+.history-chart {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.4rem;
+    align-items: end;
+    height: 120px;
+    padding: 0.5rem 0.4rem 0.2rem;
+    background: #F8FDFF;
+    border-radius: 14px;
+    border: 1px solid #E1F5FE;
+}
+
+.history-bar-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    justify-content: flex-end;
+    gap: 0.2rem;
+}
+
+.history-bar-val {
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: var(--text-muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.history-bar-col.is-today .history-bar-val {
+    color: var(--accent-pink);
+}
+
+.history-bar-track {
+    width: 100%;
+    max-width: 28px;
+    height: 64px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.history-bar-fill {
+    width: 100%;
+    background: linear-gradient(180deg, var(--primary-main), var(--primary-dark));
+    border-radius: 6px 6px 2px 2px;
+    transition: height 0.4s ease;
+}
+
+.history-bar-col.is-today .history-bar-fill {
+    background: linear-gradient(180deg, #FF80AB, var(--accent-pink));
+}
+
+.history-bar-date {
+    font-size: 0.68rem;
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+.history-bar-col.is-today .history-bar-date {
+    color: var(--primary-dark);
+    font-weight: 900;
+}
+
+.history-page-breakdown {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.2rem;
+    margin-top: 0.7rem;
+    font-size: 0.78rem;
+    color: var(--text-main);
+}
+
+.history-note {
+    text-align: center;
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    margin-top: 0.45rem;
+}
+
+@media (max-width: 480px) {
+    .counter-value {
+        font-size: 1.15rem;
+    }
+    .history-bar-date {
+        font-size: 0.62rem;
+    }
+}
